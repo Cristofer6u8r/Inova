@@ -1,3 +1,15 @@
+// --- EVIDENCIA PRODUCTO 3: WEB SERVICE PROPIO (JSON) ---
+async function cargarSucursalesInnova() {
+    try {
+        const respuesta = await fetch('api_sucursales.json');
+        const sucursales = await respuesta.json();
+        console.log("Datos desde Web Service Propio:", sucursales);
+    } catch (error) {
+        console.error("Error en API propia:", error);
+    }
+}
+cargarSucursalesInnova();
+// -------------------------------------------------------
 // --- 1. CONFIGURACIÓN DE SUPABASE ---
 const supabaseUrl = 'https://vqlnugdvpxlkwahphkja.supabase.co';
 const supabaseKey = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InZxbG51Z2R2cHhsa3dhaHBoa2phIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzI3MjE3MzksImV4cCI6MjA4ODI5NzczOX0.C1mRssxL6jsydxQwZlQsmZkzJVT5lC6knjYpb3dtLKY';
@@ -3880,4 +3892,5 @@ window.generarContratoPDF = async function (citaId) {
         console.error("Error al generar contrato:", error);
         alert("Hubo un problema al generar el contrato: " + error.message);
     }
+
 };
