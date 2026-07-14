@@ -1,0 +1,4 @@
+[
+    {"id": 1, "nombre": "Innova Central", "ubicacion": "Puebla Centro", "estado": "Operativa"},
+    {"id": 2, "nombre": "Innova Lomas", "ubicacion": "Lomas de Angelópolis", "estado": "Operativa"}
+]
